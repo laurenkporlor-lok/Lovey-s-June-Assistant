@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Lauren's June 2026</title>
+
+<style>
+:root {
+  --sage: #7A9E7E;
+  --sage-deep: #4E7A52;
+  --sage-light: #C8DBC9;
+  --sage-pale: #EDF4EE;
+  --sage-mist: #F4F8F4;
+  --blush: #E8C4C4;
+  --blush-soft: #FDF0F0;
+  --gold: #C9A96E;
+  --gold-soft: #FBF5EB;
+  --gold-deep: #A07840;
+  --cream: #FAF7F2;
+  --ink: #2A2A2A;
+  --ink-soft: #4A4A4A;
+  --muted: #8A8A8A;
+  --border: #E8EDE8;
+  --white: #FFFFFF;
+  --radius: 20px;
+  --radius-sm: 12px;
+  --shadow: 0 4px 24px rgba(74,122,82,0.08);
+  --shadow-sm: 0 2px 12px rgba(74,122,82,0.06);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);min-height:100vh;max-width:430px;margin:0 auto;position:relative;overflow-x:hidden}
+
+/* ── HEADER ── */
+.header{
+  background:linear-gradient(160deg,var(--sage-deep) 0%,var(--sage) 60%,#8FAF82 100%);
+  padding:52px 24px 28px;
+  position:relative;overflow:hidden;
+}
+.header::before{
+  content:'';position:absolute;top:-40px;right:-40px;
+  width:180px;height:180px;border-radius:50%;
+  background:rgba(255,255,255,0.06);
+}
+.header::after{
+  content:'';position:absolute;bottom:-20px;left:-20px;
+  width:100px;height:100px;border-radius:50%;
+  background:rgba(255,255,255,0.04);
+}
+.header-top{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:20px;position:relative;z-index:1}
+.logo-wrap{display:flex;align-items:center;gap:12px}
+.logo{
+  width:42px;height:42px;border-radius:50%;
+  background:rgba(255,255,255,0.2);
+  border:1.5px solid rgba(255,255,255,0.35);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Georgia',serif;
+  font-size:18px;color:#fff;font-weight:600;
+}
+.brand{font-family:'Georgia',serif;font-size:20px;color:#fff;font-weight:500;letter-spacing:0.3px}
+.brand span{display:block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:11px;font-weight:300;color:rgba(255,255,255,0.65);letter-spacing:1px;text-transform:uppercase;margin-top:1px}
+.date-pill{background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.25);border-radius:20px;padding:5px 12px;font-size:11px;color:rgba(255,255,255,0.85);font-weight:400;letter-spacing:0.3px}
+.header-greeting{position:relative;z-index:1}
+.greeting-main{font-family:'Georgia',serif;font-size:30px;color:#fff;font-weight:400;line-height:1.2;margin-bottom:4px}
+.greeting-sub{font-size:12px;color:rgba(255,255,255,0.7);font-weight:300;line-height:1.6;margin-bottom:16px}
+.affirmation{
+  background:rgba(255,255,255,0.12);
+  border-left:2px solid rgba(255,255,255,0.4);
+  border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  padding:10px 14px;
+  font-size:12px;color:rgba(255,255,255,0.85);
+  line-height:1.65;font-style:italic;font-family:'Georgia',serif;font-size:15px;
+}
+
+/* ── METRICS ROW ── */
+.metrics{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;padding:20px 20px 0}
+.metric{
+  background:var(--white);border-radius:var(--radius-sm);
+  border:1px solid var(--border);
+  padding:14px 10px;text-align:center;
+  box-shadow:var(--shadow-sm);
+}
+.metric-val{font-family:'Georgia',serif;font-size:26px;color:var(--sage-deep);font-weight:500}
+.metric-lbl{font-size:10px;color:var(--muted);margin-top:3px;font-weight:400;letter-spacing:0.3px}
+
+/* ── NAV ── */
+.nav-wrap{padding:20px 20px 0;position:sticky;top:0;z-index:100;background:var(--cream);padding-top:16px;padding-bottom:0}
+.nav{
+  display:flex;gap:6px;
+  background:var(--white);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:5px;
+  box-shadow:var(--shadow-sm);
+  overflow-x:auto;scrollbar-width:none;
+}
+.nav::-webkit-scrollbar{display:none}
+.nav-btn{
+  flex-shrink:0;padding:8px 13px;
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;font-weight:500;
+  color:var(--muted);background:none;border:none;
+  border-radius:var(--radius-sm);cursor:pointer;
+  transition:all 0.2s;white-space:nowrap;letter-spacing:0.2px;
+}
+.nav-btn.active{background:var(--sage);color:#fff;box-shadow:0 2px 8px rgba(74,122,82,0.3)}
+
+/* ── MAIN ── */
+.main{padding:16px 20px 120px}
+.section{display:none;animation:fadeUp 0.25s ease}
+.section.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── CARDS ── */
+.card{
+  background:var(--white);
+  border-radius:var(--radius);
+  border:1px solid var(--border);
+  padding:20px;margin-bottom:14px;
+  box-shadow:var(--shadow-sm);
+}
+.card-title{
+  font-family:'Georgia',serif;
+  font-size:18px;font-weight:500;color:var(--sage-deep);
+  margin-bottom:14px;letter-spacing:0.2px;
+}
+.card-subtitle{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:0.8px;font-weight:500;margin-bottom:14px}
+
+/* ── TIP ── */
+.tip{
+  background:var(--sage-pale);
+  border-radius:var(--radius-sm);
+  border-left:3px solid var(--sage);
+  padding:13px 16px;font-size:13px;
+  color:var(--ink-soft);line-height:1.65;
+  margin-bottom:14px;font-weight:300;
+}
+
+/* ── SCHEDULE ROWS ── */
+.sched-row{display:flex;gap:14px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--border)}
+.sched-row:last-child{border-bottom:none;padding-bottom:0}
+.sched-row:first-child{padding-top:0}
+.sched-time{font-size:10px;font-weight:600;color:var(--sage);min-width:72px;padding-top:2px;line-height:1.3;letter-spacing:0.3px}
+.sched-task{font-size:13px;color:var(--ink-soft);line-height:1.5;font-weight:300;flex:1}
+.tag{display:inline-block;font-size:9px;font-weight:600;padding:2px 7px;border-radius:20px;margin-left:6px;vertical-align:middle;text-transform:uppercase;letter-spacing:0.5px}
+.tf{background:#EDF0F8;color:#5A6FA0}
+.tc{background:#EAF4EA;color:#3A7A3A}
+.ta{background:#F8EDF0;color:#A05A6A}
+.th{background:#F0F5EA;color:#5A7A3A}
+.tad{background:#F8F4E8;color:#8A6A2A}
+
+/* ── TASKS ── */
+.task-item{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--border);cursor:pointer}
+.task-item:last-child{border-bottom:none;padding-bottom:0}
+.task-item:first-child{padding-top:0}
+.check{
+  width:22px;height:22px;flex-shrink:0;
+  border-radius:7px;border:1.5px solid var(--sage-light);
+  margin-top:1px;display:flex;align-items:center;justify-content:center;
+  transition:all 0.2s;background:var(--white);
+}
+.check.done{background:var(--sage);border-color:var(--sage)}
+.check.done::after{content:'✓';font-size:12px;color:#fff;font-weight:700}
+.task-txt{font-size:13px;color:var(--ink-soft);line-height:1.5;font-weight:300;transition:all 0.2s}
+.task-txt.done{text-decoration:line-through;color:var(--muted)}
+
+/* ── WEEK CARDS ── */
+.week-card{margin-bottom:14px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow-sm)}
+.week-hdr{padding:16px 20px;font-family:'Georgia',serif;font-size:18px;color:#fff;font-weight:500}
+.wk1{background:linear-gradient(135deg,#4E7A52,#6A9E6E)}
+.wk2{background:linear-gradient(135deg,#3A6A7A,#5A8A9A)}
+.wk3{background:linear-gradient(135deg,#6A5A7A,#8A7A9A)}
+.wk4{background:linear-gradient(135deg,#8A6A3A,#AA8A5A)}
+.week-hdr-sub{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:11px;color:rgba(255,255,255,0.7);font-weight:300;margin-top:2px;letter-spacing:0.3px}
+.week-body{background:var(--white);padding:16px 20px}
+.week-cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:10px}
+.wcol-title{font-size:10px;font-weight:600;color:var(--sage);text-transform:uppercase;letter-spacing:0.6px;margin-bottom:7px}
+.wcol-item{font-size:11px;color:var(--ink-soft);padding:2px 0;line-height:1.5;font-weight:300}
+.fast-tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+.ftag{font-size:10px;padding:3px 10px;border-radius:20px;background:var(--sage-pale);color:var(--sage-deep);font-weight:500;border:1px solid var(--sage-light)}
+
+/* ── EVENTS ── */
+.ev-row{display:flex;gap:14px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--border)}
+.ev-row:last-child{border-bottom:none;padding-bottom:0}
+.ev-row:first-child{padding-top:0}
+.ev-date{font-size:11px;font-weight:600;color:var(--sage-deep);min-width:58px;padding-top:1px;letter-spacing:0.2px}
+.ev-txt{font-size:13px;color:var(--ink-soft);line-height:1.5;font-weight:300}
+
+/* ── COMPANIES ── */
+.co-row{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--border)}
+.co-row:last-child{border-bottom:none;padding-bottom:0}
+.co-row:first-child{padding-top:0}
+.co-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:6px}
+.co-name{font-size:13px;font-weight:500;color:var(--ink)}
+.co-note{font-size:12px;color:var(--muted);margin-top:2px;line-height:1.4;font-weight:300}
+
+/* ── PROGRESS ── */
+.prog-row{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.prog-row:last-of-type{margin-bottom:0}
+.prog-lbl{font-size:11px;color:var(--muted);min-width:110px;font-weight:400}
+.prog-track{flex:1;height:6px;background:var(--sage-pale);border-radius:3px;overflow:hidden}
+.prog-fill{height:100%;background:linear-gradient(90deg,var(--sage),var(--sage-deep));border-radius:3px;transition:width 0.5s ease}
+.prog-pct{font-size:11px;font-weight:600;color:var(--sage-deep);min-width:28px;text-align:right}
+.btn-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.btn{
+  padding:10px 12px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:12px;font-weight:500;border-radius:var(--radius-sm);
+  border:1.5px solid var(--border);background:var(--white);
+  color:var(--ink-soft);cursor:pointer;transition:all 0.18s;letter-spacing:0.2px;
+}
+.btn:hover{border-color:var(--sage);color:var(--sage-deep)}
+.btn.primary{background:var(--sage);border-color:var(--sage);color:#fff;box-shadow:0 2px 10px rgba(74,122,82,0.25)}
+
+/* ── AI PROMPTS ── */
+.section-lbl{font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:0.8px;color:var(--sage);margin:18px 0 8px}
+.ai-card{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:13px 15px;border-radius:var(--radius-sm);
+  border:1px solid var(--border);background:var(--white);
+  cursor:pointer;margin-bottom:8px;transition:all 0.18s;
+  box-shadow:var(--shadow-sm);
+}
+.ai-card:hover{border-color:var(--sage-light);background:var(--sage-pale);transform:translateY(-1px)}
+.ai-card:active{transform:translateY(0)}
+.ai-txt{font-size:13px;color:var(--ink-soft);line-height:1.4;font-weight:300}
+.ai-icon{width:28px;height:28px;border-radius:50%;background:var(--sage-pale);border:1px solid var(--sage-light);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-left:10px;font-size:13px}
+
+/* ── MOOD ── */
+.mood-grid{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.mood-btn{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;padding:7px 15px;
+  border-radius:20px;border:1.5px solid var(--border);
+  background:var(--white);cursor:pointer;color:var(--ink-soft);
+  transition:all 0.18s;font-weight:400;
+}
+.mood-btn.sel{background:var(--sage-pale);border-color:var(--sage);color:var(--sage-deep);font-weight:500}
+textarea{
+  width:100%;border:1.5px solid var(--border);border-radius:var(--radius-sm);
+  padding:13px 14px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:13px;
+  color:var(--ink);background:var(--cream);resize:none;line-height:1.65;
+  margin-top:4px;font-weight:300;
+}
+textarea:focus{outline:none;border-color:var(--sage)}
+textarea::placeholder{color:var(--muted)}
+
+/* ── WELLNESS STEPS ── */
+.step-row{display:flex;gap:13px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--border)}
+.step-row:last-child{border-bottom:none;padding-bottom:0}
+.step-row:first-child{padding-top:0}
+.step-num{width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--sage),var(--sage-deep));color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.step-txt{font-size:13px;color:var(--ink-soft);line-height:1.5;font-weight:300}
+.step-b{font-weight:500;color:var(--ink)}
+
+/* ── ARTS HERO ── */
+.arts-hero{
+  background:linear-gradient(160deg,#B05A70,#C87A8A);
+  border-radius:var(--radius);padding:22px;margin-bottom:14px;
+  position:relative;overflow:hidden;
+}
+.arts-hero::after{content:'✦';position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:60px;color:rgba(255,255,255,0.08)}
+.arts-hero h2{font-family:'Georgia',serif;font-size:26px;color:#fff;font-weight:400;margin-bottom:4px}
+.arts-hero p{font-size:12px;color:rgba(255,255,255,0.8);line-height:1.6;font-weight:300}
+
+/* ── BULLET LIST ── */
+.bul-item{display:flex;gap:11px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--border)}
+.bul-item:last-child{border-bottom:none;padding-bottom:0}
+.bul-item:first-child{padding-top:0}
+.bul-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0;margin-top:7px}
+.bul-txt{font-size:13px;color:var(--ink-soft);line-height:1.5;font-weight:300}
+
+/* ── TOAST ── */
+#toast{
+  display:none;position:fixed;bottom:90px;left:50%;transform:translateX(-50%);
+  background:var(--sage-deep);color:#fff;padding:11px 22px;border-radius:30px;
+  font-size:12px;z-index:999;box-shadow:0 4px 20px rgba(0,0,0,0.15);
+  font-weight:500;letter-spacing:0.2px;white-space:nowrap;
+}
+
+/* ── BOTTOM NAV ── */
+.bottom-nav{
+  position:fixed;bottom:0;left:50%;transform:translateX(-50%);
+  width:100%;max-width:430px;
+  background:rgba(255,255,255,0.96);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-top:1px solid var(--border);
+  display:flex;justify-content:space-around;
+  padding:10px 0 max(14px,env(safe-area-inset-bottom));
+  z-index:200;
+}
+.bn{
+  display:flex;flex-direction:column;align-items:center;gap:3px;
+  background:none;border:none;cursor:pointer;
+  color:var(--muted);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:9px;font-weight:500;padding:2px 10px;
+  transition:all 0.18s;letter-spacing:0.3px;text-transform:uppercase;
+}
+.bn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6}
+.bn.active{color:var(--sage-deep)}
+.bn.active svg{stroke:var(--sage-deep)}
+
+/* ── DIVIDER ── */
+.divider{height:1px;background:var(--border);margin:4px 0 16px}
+
+/* ── LAUNCH COUNT ── */
+.launch-count{font-size:12px;font-weight:600;color:#B05A70}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-top">
+    <div class="logo-wrap">
+      <div class="logo">L</div>
+      <div class="brand">Lauren's June<span>Personal Assistant</span></div>
+    </div>
+    <div class="date-pill" id="live-date">June 2026</div>
+  </div>
+  <div class="header-greeting">
+    <div class="greeting-main" id="greeting">Good morning ✦</div>
+    <div class="greeting-sub" id="greeting-sub">Loading your day...</div>
+    <div class="affirmation" id="affirmation">"I am organized, focused, and making consistent progress."</div>
+  </div>
+</div>
+
+<div class="metrics">
+  <div class="metric"><div class="metric-val" id="met-done">0</div><div class="metric-lbl">Done today</div></div>
+  <div class="metric"><div class="metric-val" id="met-left">—</div><div class="metric-lbl">Remaining</div></div>
+  <div class="metric"><div class="metric-val" id="met-week">—</div><div class="metric-lbl">June week</div></div>
+</div>
+
+<div class="nav-wrap">
+  <div class="nav" id="top-nav">
+    <button class="nav-btn active" onclick="showTab('today',0)">Today</button>
+    <button class="nav-btn" onclick="showTab('calendar',1)">Calendar</button>
+    <button class="nav-btn" onclick="showTab('career',2)">Career</button>
+    <button class="nav-btn" onclick="showTab('arts',3)">Arts Galore</button>
+    <button class="nav-btn" onclick="showTab('ai',4)">AI Tools</button>
+    <button class="nav-btn" onclick="showTab('wellness',5)">Wellness</button>
+  </div>
+</div>
+
+<div class="main">
+
+<!-- ════ TODAY ════ -->
+<div class="section active" id="tab-today">
+  <div class="tip" id="daily-tip">Loading today's message...</div>
+  <div class="card">
+    <div class="card-title">Today's Schedule</div>
+    <div id="schedule-list"></div>
+  </div>
+  <div class="card">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
+      <div class="card-title" style="margin-bottom:0">Today's Tasks</div>
+      <div style="font-size:12px;font-weight:600;color:var(--sage-deep)" id="task-count">0 / 0</div>
+    </div>
+    <div id="task-list"></div>
+  </div>
+</div>
+
+<!-- ════ CALENDAR ════ -->
+<div class="section" id="tab-calendar">
+
+  <div class="week-card">
+    <div class="week-hdr wk1">Week 1 · Midyear Fast
+      <div class="week-hdr-sub">June 1 – 7 · Fast begins · Family events</div>
+    </div>
+    <div class="week-body">
+      <div class="fast-tags">
+        <span class="ftag">🌙 12AM–6PM fast</span>
+        <span class="ftag">🌅 6AM–6PM fast</span>
+        <span class="ftag">📖 Bible 5–6AM daily</span>
+      </div>
+      <div class="week-cols">
+        <div>
+          <div class="wcol-title">Events</div>
+          <div class="wcol-item">Jun 1 — Fast begins</div>
+          <div class="wcol-item">Jun 4 — Travel to PA · Graduation</div>
+          <div class="wcol-item">Jun 5 — Cousin's wedding · Long Island</div>
+          <div class="wcol-item">Jun 6 — Sight & Sound Theater</div>
+          <div class="wcol-item">Jun 7 — Fast ends (Sunday)</div>
+        </div>
+        <div>
+          <div class="wcol-title">Spiritual</div>
+          <div class="wcol-item">Bible 5–6AM every day</div>
+          <div class="wcol-item">Daily journal reflection</div>
+          <div class="wcol-item">Prayer before each work block</div>
+          <div class="wcol-item">Rest on travel days Jun 4–6</div>
+        </div>
+        <div>
+          <div class="wcol-title">Focus</div>
+          <div class="wcol-item">2–3 job applications</div>
+          <div class="wcol-item">Research companies</div>
+          <div class="wcol-item">Arts Galore launch notes</div>
+          <div class="wcol-item">Curriculum brain dump</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="week-card">
+    <div class="week-hdr wk2">Week 2 · Momentum
+      <div class="week-hdr-sub">June 8 – 14 · Admin calls · Deep work begins</div>
+    </div>
+    <div class="week-body">
+      <div class="week-cols">
+        <div>
+          <div class="wcol-title">Events</div>
+          <div class="wcol-item">Jun 10 — Follow up: Education Pioneers</div>
+          <div class="wcol-item">Call insurance re: license</div>
+          <div class="wcol-item">Call lawyer — car accident</div>
+        </div>
+        <div>
+          <div class="wcol-title">Spiritual</div>
+          <div class="wcol-item">Bible 5–6AM daily</div>
+          <div class="wcol-item">Evening gratitude journal</div>
+          <div class="wcol-item">Nightly emotional check-in</div>
+        </div>
+        <div>
+          <div class="wcol-title">Focus</div>
+          <div class="wcol-item">AI Curriculum draft</div>
+          <div class="wcol-item">Apply to 3–5 jobs</div>
+          <div class="wcol-item">3 LinkedIn modules</div>
+          <div class="wcol-item">Arts Galore: 3 posts</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="week-card">
+    <div class="week-hdr wk3">Week 3 · Build
+      <div class="week-hdr-sub">June 15 – 21 · Curriculum 50% · Arts Galore date locked</div>
+    </div>
+    <div class="week-body">
+      <div class="week-cols">
+        <div>
+          <div class="wcol-title">Events</div>
+          <div class="wcol-item">Mid-June goal check-in</div>
+          <div class="wcol-item">Decide Arts Galore launch date by Jun 21</div>
+        </div>
+        <div>
+          <div class="wcol-title">Spiritual</div>
+          <div class="wcol-item">Bible 5–6AM daily</div>
+          <div class="wcol-item">Celebrate small wins</div>
+          <div class="wcol-item">Gratitude journaling</div>
+        </div>
+        <div>
+          <div class="wcol-title">Focus</div>
+          <div class="wcol-item">Curriculum 50% complete</div>
+          <div class="wcol-item">Start pitch deck</div>
+          <div class="wcol-item">Begin The Siren's Call</div>
+          <div class="wcol-item">5 social posts</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="week-card">
+    <div class="week-hdr wk4">Week 4 · Finish & Launch
+      <div class="week-hdr-sub">June 22 – 30 · ENG 151 · Curriculum complete · Pitch</div>
+    </div>
+    <div class="week-body">
+      <div class="week-cols">
+        <div>
+          <div class="wcol-title">Events</div>
+          <div class="wcol-item">Jun 24–26 — ENG 151 curriculum (CSI)</div>
+          <div class="wcol-item">Jun 30 — Month-end review</div>
+        </div>
+        <div>
+          <div class="wcol-title">Spiritual</div>
+          <div class="wcol-item">Bible 5–6AM daily</div>
+          <div class="wcol-item">Reflection: What did God do?</div>
+        </div>
+        <div>
+          <div class="wcol-title">Focus</div>
+          <div class="wcol-item">AI Curriculum complete</div>
+          <div class="wcol-item">Pitch outreach emails</div>
+          <div class="wcol-item">Arts Galore July plan</div>
+          <div class="wcol-item">ENG 151 curriculum done</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">All Key Dates</div>
+    <div class="ev-row"><div class="ev-date">Jun 1</div><div class="ev-txt">Church midyear fast begins</div></div>
+    <div class="ev-row"><div class="ev-date">Jun 4</div><div class="ev-txt">Travel to Pennsylvania — cousin's high school graduation</div></div>
+    <div class="ev-row"><div class="ev-date">Jun 5</div><div class="ev-txt">Cousin's wedding — Long Island, NY</div></div>
+    <div class="ev-row"><div class="ev-date">Jun 6</div><div class="ev-txt">Sight & Sound Theater</div></div>
+    <div class="ev-row"><div class="ev-date">Jun 7</div><div class="ev-txt">Midyear fast ends (Sunday)</div></div>
+    <div class="ev-row"><div class="ev-date">Jun 10</div><div class="ev-txt">Follow up — Education Pioneers application</div></div>
+    <div class="ev-row"><div class="ev-date">Jun 24–26</div><div class="ev-txt">ENG 151 curriculum sessions — College of Staten Island</div></div>
+    <div class="ev-row"><div class="ev-date">Jun 30</div><div class="ev-txt">Month-end review + July planning</div></div>
+    <div class="ev-row"><div class="ev-date">Jul – Aug</div><div class="ev-txt">Arts Galore book launch event (target)</div></div>
+  </div>
+</div>
+
+<!-- ════ CAREER ════ -->
+<div class="section" id="tab-career">
+  <div class="tip">You don't have a job right now — that's temporary. Your goal: 2–3 applications per week, consistent follow-ups, and a pitch-ready curriculum by June 30. Keep planting. Your harvest is coming.</div>
+
+  <div class="card">
+    <div class="card-title">Target Companies</div>
+    <div class="co-row"><div class="co-dot" style="background:var(--sage)"></div><div><div class="co-name">Education Pioneers</div><div class="co-note">Applied — follow up June 10 if no response</div></div></div>
+    <div class="co-row"><div class="co-dot" style="background:#5A8AA0"></div><div><div class="co-name">Victory's Education Services</div><div class="co-note">Staten Island, NY — research + apply Week 2</div></div></div>
+    <div class="co-row"><div class="co-dot" style="background:#7A6A9A"></div><div><div class="co-name">Commonn</div><div class="co-note">Research curriculum/ID roles — apply by June 21</div></div></div>
+    <div class="co-row"><div class="co-dot" style="background:var(--gold)"></div><div><div class="co-name">Fast Track Kids</div><div class="co-note">Research educational programs — apply by June 21</div></div></div>
+    <div class="co-row"><div class="co-dot" style="background:#B05A70"></div><div><div class="co-name">EdTech Integration</div><div class="co-note">Research and reach out — Week 3 target</div></div></div>
+    <div class="co-row"><div class="co-dot" style="background:var(--muted)"></div><div><div class="co-name">LinkedIn Easy Apply</div><div class="co-note">2–3 applications per week minimum</div></div></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">AI Curriculum Progress</div>
+    <div class="prog-row"><div class="prog-lbl">Week 1 — Brain dump</div><div class="prog-track"><div class="prog-fill" id="p1" style="width:0%"></div></div><div class="prog-pct" id="pv1">0%</div></div>
+    <div class="prog-row"><div class="prog-lbl">Week 2 — Draft outline</div><div class="prog-track"><div class="prog-fill" id="p2" style="width:0%"></div></div><div class="prog-pct" id="pv2">0%</div></div>
+    <div class="prog-row"><div class="prog-lbl">Week 3 — Build lessons</div><div class="prog-track"><div class="prog-fill" id="p3" style="width:0%"></div></div><div class="prog-pct" id="pv3">0%</div></div>
+    <div class="prog-row"><div class="prog-lbl">Week 4 — Polish & pitch</div><div class="prog-track"><div class="prog-fill" id="p4" style="width:0%"></div></div><div class="prog-pct" id="pv4">0%</div></div>
+    <div class="btn-grid">
+      <button class="btn" onclick="setProgress(25)">Week 1 done ✓</button>
+      <button class="btn" onclick="setProgress(50)">Week 2 done ✓</button>
+      <button class="btn" onclick="setProgress(75)">Week 3 done ✓</button>
+      <button class="btn primary" onclick="setProgress(100)">Curriculum complete! 🎉</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">LinkedIn Learning Courses</div>
+    <div id="courses-list"></div>
+  </div>
+</div>
+
+<!-- ════ ARTS GALORE ════ -->
+<div class="section" id="tab-arts">
+  <div class="arts-hero">
+    <h2>Arts Galore ✦</h2>
+    <p>Your faith-filled creative coloring brand.<br>June = preparation. Launch = July or early August.</p>
+  </div>
+
+  <div class="card">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
+      <div class="card-title" style="margin-bottom:0">Launch Checklist</div>
+      <div class="launch-count" id="launch-count">0 / 8</div>
+    </div>
+    <div id="launch-list"></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Social Media Plan</div>
+    <div class="sched-row"><div class="sched-time" style="color:#B05A70">Instagram</div><div class="sched-task">3 posts/week — behind-scenes, page previews, faith quotes + coloring</div></div>
+    <div class="sched-row"><div class="sched-time" style="color:#B05A70">Pinterest</div><div class="sched-task">5 pins/day — keywords: "Christian coloring pages for adults," "faith art printables," "free scripture coloring"</div></div>
+    <div class="sched-row"><div class="sched-time" style="color:#B05A70">Etsy/Gumroad</div><div class="sched-task">List 1 free digital coloring page this month to build your email list</div></div>
+    <div class="sched-row"><div class="sched-time" style="color:#B05A70">Amazon KDP</div><div class="sched-task">Set up both books — get ISBN/ASIN ready before launch</div></div>
+    <div class="sched-row"><div class="sched-time" style="color:#B05A70">Email list</div><div class="sched-task">Set up free Mailchimp or ConvertKit + write 1 welcome email</div></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Ways to Earn Right Now</div>
+    <div class="bul-item"><div class="bul-dot" style="background:#B05A70"></div><div class="bul-txt">Sell PDF coloring pages on Etsy for $2–$5 each — nearly zero cost to start</div></div>
+    <div class="bul-item"><div class="bul-dot" style="background:#B05A70"></div><div class="bul-txt">Bundle 10 pages into a "Faith & Color" pack for $9.99</div></div>
+    <div class="bul-item"><div class="bul-dot" style="background:#B05A70"></div><div class="bul-txt">Offer a "Color + Pray" digital journal on Gumroad or Etsy</div></div>
+    <div class="bul-item"><div class="bul-dot" style="background:#B05A70"></div><div class="bul-txt">Pinterest SEO: "Free Christian Coloring Pages for Adults" drives free organic traffic</div></div>
+    <div class="bul-item"><div class="bul-dot" style="background:#B05A70"></div><div class="bul-txt">Sell at church events, craft fairs, or women's retreats — low cost, high return</div></div>
+    <div class="bul-item"><div class="bul-dot" style="background:#B05A70"></div><div class="bul-txt">Collaborate with faith-based influencers for a shoutout in exchange for a free book</div></div>
+  </div>
+</div>
+
+<!-- ════ AI TOOLS ════ -->
+<div class="section" id="tab-ai">
+  <div class="tip">Tap any prompt below — it copies to your clipboard automatically. Then open Claude (or any AI chat) and paste it. It will help you right away.</div>
+
+  <div class="section-lbl">Career & Job Search</div>
+  <div class="ai-card" onclick="copyPrompt('I have a job description I want to apply to. Please help me tailor my resume bullet points and write a strong cover letter for an instructional designer / EdTech role. I will paste the job description now.')">
+    <div class="ai-txt">Tailor my resume for a job application</div>
+    <div class="ai-icon">→</div>
+  </div>
+  <div class="ai-card" onclick="copyPrompt('Give me 10 likely interview questions for an EdTech instructional designer role, and coach me on how to answer each one based on my background in curriculum design and AI literacy.')">
+    <div class="ai-txt">Prep me for an EdTech interview</div>
+    <div class="ai-icon">→</div>
+  </div>
+
+  <div class="section-lbl">AI Curriculum</div>
+  <div class="ai-card" onclick="copyPrompt('I am creating an AI literacy curriculum for educational companies and schools. Write 5 learning objectives for Module 1 (What is AI?) using Bloom\'s Taxonomy. Make them specific and measurable.')">
+    <div class="ai-txt">Write learning objectives for my AI curriculum</div>
+    <div class="ai-icon">→</div>
+  </div>
+  <div class="ai-card" onclick="copyPrompt('Help me write a 1-page pitch for my AI literacy curriculum. My audience is K-12 schools and edtech companies in New York. Highlight instructional design quality and real-world relevance. Companies I am pitching: Victory\'s Education Services, Commonn, Fast Track Kids, EdTech Integration.')">
+    <div class="ai-txt">Write my curriculum pitch (1 page)</div>
+    <div class="ai-icon">→</div>
+  </div>
+
+  <div class="section-lbl">Arts Galore</div>
+  <div class="ai-card" onclick="copyPrompt('Write 5 Pinterest pin descriptions for Arts Galore, my faith-filled adult coloring book brand. Include SEO keywords like Christian coloring pages, faith art, and scripture coloring. Keep each under 100 words.')">
+    <div class="ai-txt">Write 5 Pinterest pin descriptions</div>
+    <div class="ai-icon">→</div>
+  </div>
+  <div class="ai-card" onclick="copyPrompt('Write 3 Instagram captions for Arts Galore, a faith-filled coloring brand. One motivational, one behind-the-scenes, one promoting the coloring book. Include a call to action and relevant hashtags.')">
+    <div class="ai-txt">Write Instagram captions for Arts Galore</div>
+    <div class="ai-icon">→</div>
+  </div>
+
+  <div class="section-lbl">Daily Planning</div>
+  <div class="ai-card" onclick="copyPrompt('I have a full day ahead. My priorities today are: 1) job applications, 2) Arts Galore social media content, 3) AI curriculum work. Help me build a focused time-block schedule from 8AM to 9PM with buffer time and a 20-minute outdoor walk.')">
+    <div class="ai-txt">Build my schedule for today</div>
+    <div class="ai-icon">→</div>
+  </div>
+  <div class="ai-card" onclick="copyPrompt('I am reading The Siren\'s Call to help build a writing curriculum for ENG 151 at the College of Staten Island. Help me identify key themes, writing strategies in the book, and how to turn them into curriculum activities for a college writing course.')">
+    <div class="ai-txt">Help with The Siren's Call curriculum</div>
+    <div class="ai-icon">→</div>
+  </div>
+
+  <div class="section-lbl">Emotional & Spiritual</div>
+  <div class="ai-card" onclick="copyPrompt('I want to do a quick emotional check-in. Ask me how I am feeling, then give me 3 reflection journal questions based on my answer to help me process it in a healthy and faith-grounded way.')">
+    <div class="ai-txt">Guide me through an emotional check-in</div>
+    <div class="ai-icon">→</div>
+  </div>
+</div>
+
+<!-- ════ WELLNESS ════ -->
+<div class="section" id="tab-wellness">
+  <div class="card">
+    <div class="card-title">Daily Spiritual Anchors</div>
+    <div class="sched-row"><div class="sched-time">5:00 AM</div><div class="sched-task">Bible reading — non-negotiable, every single day <span class="tag tf">faith</span></div></div>
+    <div class="sched-row"><div class="sched-time">6:00 AM</div><div class="sched-task">Write 1 thing you're trusting God with today</div></div>
+    <div class="sched-row"><div class="sched-time">Before work</div><div class="sched-task">60-second prayer of focus before each deep work block</div></div>
+    <div class="sched-row"><div class="sched-time">Evening</div><div class="sched-task">Gratitude — 3 things God did today, however small</div></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">5-Step Emotional Check-In</div>
+    <div class="step-row"><div class="step-num">1</div><div class="step-txt"><span class="step-b">Name it.</span> "Right now I feel ___ because ___."</div></div>
+    <div class="step-row"><div class="step-num">2</div><div class="step-txt"><span class="step-b">Rate it.</span> On a scale of 1–10, how intense is this feeling?</div></div>
+    <div class="step-row"><div class="step-num">3</div><div class="step-txt"><span class="step-b">Examine it.</span> Is this based on a fact, or a fear or assumption?</div></div>
+    <div class="step-row"><div class="step-num">4</div><div class="step-txt"><span class="step-b">Respond.</span> What is ONE grounded action I can take right now?</div></div>
+    <div class="step-row"><div class="step-num">5</div><div class="step-txt"><span class="step-b">Release it.</span> Write: "I release this to God."</div></div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Quick Journal</div>
+    <div class="card-subtitle">How are you feeling right now?</div>
+    <div class="mood-grid">
+      <button class="mood-btn" onclick="selectMood(this,'grateful')">Grateful</button>
+      <button class="mood-btn" onclick="selectMood(this,'tired')">Tired</button>
+      <button class="mood-btn" onclick="selectMood(this,'anxious')">Anxious</button>
+      <button class="mood-btn" onclick="selectMood(this,'hopeful')">Hopeful</button>
+      <button class="mood-btn" onclick="selectMood(this,'overwhelmed')">Overwhelmed</button>
+      <button class="mood-btn" onclick="selectMood(this,'peaceful')">Peaceful</button>
+    </div>
+    <textarea id="journal-txt" rows="4" placeholder="What's on my heart today..."></textarea>
+    <button class="btn primary" style="width:100%;margin-top:12px" onclick="copyJournal()">Copy reflection prompt → paste into Claude</button>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Wellness Non-Negotiables</div>
+    <div class="bul-item"><div class="bul-dot" style="background:var(--sage)"></div><div class="bul-txt">20-minute outdoor walk every single day — medicine for your mood and focus</div></div>
+    <div class="bul-item"><div class="bul-dot" style="background:var(--sage)"></div><div class="bul-txt">Drink water first thing when you wake — before coffee, before your phone</div></div>
+    <div class="bul-item"><div class="bul-dot" style="background:var(--sage)"></div><div class="bul-txt">Phone-free mornings until 8:30AM — Bible first, then the world</div></div>
+    <div class="bul-item"><div class="bul-dot" style="background:var(--sage)"></div><div class="bul-txt">Color or create for 15 minutes when overwhelmed — Arts Galore is also self-care</div></div>
+    <div class="bul-item"><div class="bul-dot" style="background:var(--sage)"></div><div class="bul-txt">Protect your sleep — even on fasting days, rest is spiritual too</div></div>
+  </div>
+</div>
+
+</div><!-- end main -->
+
+<div id="toast">Copied! Open Claude and paste it ✓</div>
+
+<nav class="bottom-nav">
+  <button class="bn active" id="bn0" onclick="showTab('today',0)">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Today
+  </button>
+  <button class="bn" id="bn1" onclick="showTab('calendar',1)">
+    <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>Calendar
+  </button>
+  <button class="bn" id="bn2" onclick="showTab('career',2)">
+    <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a4 4 0 018 0v2"/></svg>Career
+  </button>
+  <button class="bn" id="bn3" onclick="showTab('arts',3)">
+    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c1.1 0 2-.9 2-2v-.5c0-.55.45-1 1-1h1c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8z"/></svg>Arts
+  </button>
+  <button class="bn" id="bn4" onclick="showTab('ai',4)">
+    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3M12 17h.01"/></svg>AI
+  </button>
+  <button class="bn" id="bn5" onclick="showTab('wellness',5)">
+    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>Wellness
+  </button>
+</nav>
+
+<script>
+// ── DATE ──
+const realNow = new Date();
+const rMonth = realNow.getMonth();
+const rDay = realNow.getDate();
+let juneDay, dayName, isPreJune = false;
+if(rMonth === 5){ juneDay = rDay; }
+else if(rMonth === 4 && rDay === 31){ isPreJune = true; juneDay = 1; }
+else { juneDay = 1; }
+const juneDate = new Date(2026,5,juneDay);
+const DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+dayName = DAYS[juneDate.getDay()];
+const weekNum = Math.ceil(juneDay/7);
+const hr = realNow.getHours();
+
+document.getElementById('live-date').textContent = isPreJune ? 'May 31 — June starts tomorrow' : dayName+', June '+juneDay;
+const greet = hr<12?'Good morning':hr<17?'Good afternoon':'Good evening';
+document.getElementById('greeting').textContent = greet + (isPreJune ? ' — June 1 is tomorrow ✦' : ' ✦');
+document.getElementById('greeting-sub').textContent = isPreJune
+  ? 'Tomorrow your fast begins and your new season starts. You are ready.'
+  : "It's "+dayName+", June "+juneDay+". Here is your day — one faithful step at a time.";
+document.getElementById('met-week').textContent = 'Wk '+weekNum;
+
+const affirmations = [
+  '"I am organized, focused, and making consistent progress. My faith anchors every decision today."',
+  '"I am actively becoming the instructional designer and EdTech professional I was called to be."',
+  '"My creativity has real value. Arts Galore is growing and generating impact."',
+  '"I end June stronger, healthier, and more aligned than I started."',
+  '"When I don\'t know what to do next, I open the schedule and do the very next thing."',
+  '"I am building something beautiful — one faithful, intentional step at a time."',
+  '"Rest is not laziness. Prayer is not wasted time. God goes before me."',
+];
+document.getElementById('affirmation').textContent = affirmations[juneDay % affirmations.length];
+
+const tips = [
+  "Tomorrow June 1: Your fast begins and your new season starts. Rest today, prepare your heart tonight.",
+  "After Bible time, write one sentence: 'Today I am trusting God with ___.' That sentence is your anchor.",
+  "Your 20-minute walk is non-negotiable — it will improve your focus for the entire afternoon.",
+  "Every job application you send is a seed. Keep planting. Your harvest is coming.",
+  "Arts Galore: Post consistently even when the audience is small. The algorithm rewards persistence.",
+  "Emotional check-in: Name it before you react. 'I feel ___ because ___.' That pause changes everything.",
+  "One LinkedIn module a day = 30 modules by end of June. That's a real, meaningful credential boost.",
+];
+document.getElementById('daily-tip').textContent = tips[isPreJune ? 0 : juneDay % tips.length];
+
+// ── SCHEDULE ──
+const schedule = [
+  {t:'5:00 – 6:00 AM',task:'Bible reading & prayer',tag:'tf',tagTxt:'faith'},
+  {t:'6:00 – 8:00 AM',task:'Journal 1 sentence + rest if needed',tag:null},
+  {t:'8:00 – 8:30 AM',task:'Wake-up: hydrate, stretch, get dressed',tag:'th',tagTxt:'health'},
+  {t:'8:30 – 9:00 AM',task:"Review today's plan right here",tag:null},
+  {t:'9:00 – 11:30 AM',task:'Deep work block 1 — Career / Curriculum / Job apps',tag:'tc',tagTxt:'career'},
+  {t:'11:30 AM',task:'20-minute outdoor walk + break',tag:'th',tagTxt:'health'},
+  {t:'12:00 – 1:00 PM',task:'Lunch + 1 LinkedIn Learning module',tag:'tc',tagTxt:'career'},
+  {t:'1:00 – 3:30 PM',task:'Deep work block 2 — Arts Galore / Social media',tag:'ta',tagTxt:'arts'},
+  {t:'3:30 – 4:00 PM',task:'Admin: emails, calls, applications',tag:'tad',tagTxt:'admin'},
+  {t:'4:00 – 5:30 PM',task:"Reading: The Siren's Call or personal dev book",tag:null},
+  {t:'7:30 – 8:30 PM',task:'Emotional check-in + journal',tag:'tf',tagTxt:'faith'},
+  {t:'9:30 – 10:00 PM',task:"Plan tomorrow — write your 3 morning wins",tag:null},
+];
+document.getElementById('schedule-list').innerHTML = schedule.map(s=>
+  `<div class="sched-row"><div class="sched-time">${s.t}</div><div class="sched-task">${s.task}${s.tag?`<span class="tag ${s.tag}">${s.tagTxt}</span>`:''}</div></div>`
+).join('');
+
+// ── TASKS ──
+const tasksByDay = {
+  Sunday:['Rest and attend church / worship','Light journaling: What is God saying to me this month?','Plan the week ahead — write your top 3 priorities','Prepare spiritually for the fast if Week 1','Go to bed by 10PM'],
+  Monday:['Apply to 1 job on LinkedIn','Complete 1 LinkedIn Learning module','Post on Arts Galore Instagram','Read 20 pages of The Siren\'s Call','Take your 20-minute outdoor walk','Evening emotional check-in'],
+  Tuesday:['Write 1 section of AI Curriculum','Research a target company (Victory\'s, Commonn, etc.)','Schedule 3 Pinterest pins for Arts Galore','Read 20 pages of The Siren\'s Call','Journal: what went well today?'],
+  Wednesday:['Apply to 1–2 jobs on LinkedIn','Complete 1 LinkedIn Learning module','Arts Galore: draft 1 Instagram caption','Take your 20-minute outdoor walk','Review curriculum progress this week'],
+  Thursday:['Deep work: AI Curriculum — write or refine 1 module','Follow up on any pending job applications','Prep social media content for the weekend','Bible reading reflection — write 3 sentences'],
+  Friday:['Apply to 1 job','Arts Galore: create or post 1 piece of content','Weekly review — what went well? What to adjust?','Plan next week\'s 3 biggest priorities','Rest and enjoy your evening'],
+  Saturday:['Light creative work — coloring page or reading','Pin 5 items on Pinterest for Arts Galore','Personal development reading (20+ pages)','Rest, family time, or church prep','Gratitude list: 5 things from this week'],
+};
+const todayTasks = isPreJune ? tasksByDay['Monday'] : (tasksByDay[dayName]||tasksByDay['Monday']);
+const tKey = 'tasks_june_'+(isPreJune?'preview':juneDay);
+let savedTasks = JSON.parse(localStorage.getItem(tKey)||'[]');
+while(savedTasks.length<todayTasks.length) savedTasks.push(false);
+
+function renderTasks(){
+  const done=savedTasks.filter(Boolean).length;
+  document.getElementById('task-count').textContent=done+' / '+todayTasks.length;
+  document.getElementById('met-done').textContent=done;
+  document.getElementById('met-left').textContent=todayTasks.length-done;
+  document.getElementById('task-list').innerHTML=todayTasks.map((t,i)=>
+    `<div class="task-item" onclick="toggleTask(${i})">
+      <div class="check ${savedTasks[i]?'done':''}"></div>
+      <div class="task-txt ${savedTasks[i]?'done':''}">${t}</div>
+    </div>`
+  ).join('');
+}
+function toggleTask(i){savedTasks[i]=!savedTasks[i];localStorage.setItem(tKey,JSON.stringify(savedTasks));renderTasks();}
+renderTasks();
+
+// ── COURSES ──
+const courses=['Instructional Design Essentials','Creating Online Courses','AI Literacy for Educators','eLearning Authoring Tools (Articulate/Rise)','Reading Comprehension & Learning Strategies','Canva for Educators','Personal Branding on LinkedIn','Curriculum Design Fundamentals'];
+let savedCourses=JSON.parse(localStorage.getItem('courses_june')||'[]');
+while(savedCourses.length<courses.length) savedCourses.push(false);
+function renderCourses(){
+  document.getElementById('courses-list').innerHTML=courses.map((c,i)=>
+    `<div class="task-item" onclick="toggleCourse(${i})">
+      <div class="check ${savedCourses[i]?'done':''}"></div>
+      <div class="task-txt ${savedCourses[i]?'done':''}">${c}</div>
+    </div>`
+  ).join('');
+}
+function toggleCourse(i){savedCourses[i]=!savedCourses[i];localStorage.setItem('courses_june',JSON.stringify(savedCourses));renderCourses();}
+renderCourses();
+
+// ── LAUNCH CHECKLIST ──
+const launchItems=['Finalize both coloring books — confirm print-ready','Set up Etsy or Gumroad for digital + print sales','Write launch event outline for July/August','Post 3x/week on Instagram throughout June','Create 5 Pinterest boards with keyword-rich titles','List 1 free digital coloring page to build email list','Set up Mailchimp or ConvertKit + write welcome email','Decide firm launch date by June 21'];
+let savedLaunch=JSON.parse(localStorage.getItem('launch_june')||'[]');
+while(savedLaunch.length<launchItems.length) savedLaunch.push(false);
+function renderLaunch(){
+  const done=savedLaunch.filter(Boolean).length;
+  document.getElementById('launch-count').textContent=done+' / '+launchItems.length;
+  document.getElementById('launch-list').innerHTML=launchItems.map((item,i)=>
+    `<div class="task-item" onclick="toggleLaunch(${i})">
+      <div class="check ${savedLaunch[i]?'done':''}"></div>
+      <div class="task-txt ${savedLaunch[i]?'done':''}">${item}</div>
+    </div>`
+  ).join('');
+}
+function toggleLaunch(i){savedLaunch[i]=!savedLaunch[i];localStorage.setItem('launch_june',JSON.stringify(savedLaunch));renderLaunch();}
+renderLaunch();
+
+// ── PROGRESS BARS ──
+const currProg=parseInt(localStorage.getItem('curriculum_progress')||'0');
+function setProgress(pct){localStorage.setItem('curriculum_progress',pct);updateBars(pct);}
+function updateBars(pct){
+  [[1,'p1','pv1'],[2,'p2','pv2'],[3,'p3','pv3'],[4,'p4','pv4']].forEach(([w,id,vid])=>{
+    const wp=Math.min(100,Math.max(0,(pct-(w-1)*25)/25*100));
+    document.getElementById(id).style.width=wp+'%';
+    document.getElementById(vid).textContent=Math.round(wp)+'%';
+  });
+}
+updateBars(currProg);
+
+// ── NAVIGATION ──
+const tabNames=['today','calendar','career','arts','ai','wellness'];
+function showTab(name,idx){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.getElementById('tab-'+name).classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.nav .nav-btn')[idx].classList.add('active');
+  document.querySelectorAll('.bn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('bn'+idx).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// ── MOOD & JOURNAL ──
+let selectedMood='';
+function selectMood(btn,mood){
+  document.querySelectorAll('.mood-btn').forEach(b=>b.classList.remove('sel'));
+  btn.classList.add('sel'); selectedMood=mood;
+}
+function copyJournal(){
+  const text=document.getElementById('journal-txt').value;
+  const mood=selectedMood?'I am feeling '+selectedMood+'. ':'';
+  copyPrompt(mood+(text||'')+(text?' ':'')+'Please give me 3 gentle reflection journal questions to help me process this in a healthy and faith-grounded way, and end with one short encouraging reminder.');
+}
+
+// ── COPY PROMPTS ──
+function copyPrompt(text){
+  const toast=document.getElementById('toast');
+  if(navigator.clipboard){
+    navigator.clipboard.writeText(text).then(()=>{showToast();}).catch(()=>fallbackCopy(text));
+  } else { fallbackCopy(text); }
+}
+function fallbackCopy(text){
+  const ta=document.createElement('textarea');
+  ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');showToast();}catch(e){}
+  document.body.removeChild(ta);
+}
+function showToast(){
+  const t=document.getElementById('toast');
+  t.style.display='block';
+  setTimeout(()=>t.style.display='none',2800);
+}
+</script>
+</body>
+</html>
